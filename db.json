@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "name": "Vanessa Sahetapy",
+    "title": "KLABAT UNIVERSITY STUDENTS",
+    "bio": "Aktif berkontribusi dalam organisasi dan kepanitiaan, selalu siap memimpin, berkolaborasi, dan belajar dari setiap pengalaman..",
+    "image": "/vanessa-profile.jpg",
+    "desc": "Saya memiliki kemampuan dalam berbagai bahasa pemrograman, termasuk Python, C#, HTML, CSS, dan JavaScript. Untuk analisis data, saya berpengalaman menggunakan Oracle, serta mahir memanfaatkan berbagai tools seperti Microsoft Excel, Word, dan Canva. Selain kemampuan teknis, saya juga memiliki keterampilan komunikasi yang kuat, termasuk public speaking dan kemampuan menulis korespondensi formal maupun teknis dalam bahasa Inggris."
+  },
+  "stats": [
+    { "id": 1, "label": "Years Experience", "value": "2+" },
+    { "id": 2, "label": "Projects Completed", "value": "10+" },
+    { "id": 3, "label": "Happy Clients", "value": "5+" }
+  ],
+  "achievements": [
+    { "id": 1, "title": "Officers Filkomday 2025" },
+    { "id": 2, "title": "Panitia Filkomday 2024" },
+    { "id": 3, "title": "Panitia Exhibition FX Media 2025" },
+    { "id": 4, "title": "Anggota SENAT BEM CSSA 2024/2025" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "UI Design",
+      "description": "Final Project Mata Kuliah Web Design.",
+      "image": "/project1.png"
+    },
+    {
+      "id": 2,
+      "title": "Make A City",
+      "description": "Project Final Mata Kuliah Imtro Game Development",
+      "image": "/project2.png"
+    },
+    {
+      "id": 3,
+      "title": "Document System UI",
+      "description": "Project Proposal Business Correspondance.",
+      "image": "/project3.png"
+    }, 
+    {
+      "id": 4,
+      "title": "Proposal",
+      "description": "Project Proposal Business Correspondance.",
+      "image": "/project4.png"
+    }
+
+
+  ],
+  "contact": {
+    "email": "sahetapyvena@gmail.com",
+    "phone": "085396928945",
+    "location": "Manado, Indonesia",
+    "social": {
+      "github": "https://github.com/vanessasahetapy",
+      "instagram": "https://www.instagram.com/tomakevefeelseen?igsh=MWdwN2c2NWEzazV0NQ=="
+    }
+  }
+}
